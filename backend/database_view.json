@@ -1,0 +1,977 @@
+{
+  "exportDate": "2026-03-09T12:22:31.578Z",
+  "collections": {
+    "users": [
+      {
+        "_id": "69ae9f92e3fbc73beee2d1b5",
+        "username": "admin",
+        "email": "admin@ecodecision.ai",
+        "password": "$2a$10$8qUb7eUb75bogq/KMBQR9..uaLg6McCgeBy4IHmUjM6urhRxCf/Fi",
+        "role": "admin",
+        "createdAt": "2026-03-09T10:23:14.678Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1b7",
+        "username": "manager",
+        "email": "manager@ecodecision.ai",
+        "password": "$2a$10$8qUb7eUb75bogq/KMBQR9.pbVwdbvf/FdohGeOg5VCDfMpRfzWhQW",
+        "role": "manager",
+        "createdAt": "2026-03-09T10:23:14.840Z",
+        "__v": 0
+      }
+    ],
+    "resourceData": [
+      {
+        "_id": "69ae9f92e3fbc73beee2d1b9",
+        "date": "2025-09-10T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 239.97,
+        "waterLiters": 1962.49,
+        "createdAt": "2026-03-09T10:23:14.851Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ba",
+        "date": "2025-09-11T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 253.76,
+        "waterLiters": 1772.12,
+        "createdAt": "2026-03-09T10:23:14.852Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1bb",
+        "date": "2025-09-12T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 257.67,
+        "waterLiters": 1806.36,
+        "createdAt": "2026-03-09T10:23:14.852Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1bc",
+        "date": "2025-09-13T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 134.12,
+        "waterLiters": 1132.79,
+        "createdAt": "2026-03-09T10:23:14.852Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1bd",
+        "date": "2025-09-14T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 159.89,
+        "waterLiters": 1377.97,
+        "createdAt": "2026-03-09T10:23:14.852Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1be",
+        "date": "2025-09-15T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 230.26,
+        "waterLiters": 1650.54,
+        "createdAt": "2026-03-09T10:23:14.853Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1bf",
+        "date": "2025-09-16T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 245.99,
+        "waterLiters": 1956.06,
+        "createdAt": "2026-03-09T10:23:14.853Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c0",
+        "date": "2025-09-17T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 228.55,
+        "waterLiters": 1783,
+        "createdAt": "2026-03-09T10:23:14.853Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c1",
+        "date": "2025-09-18T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 258.21,
+        "waterLiters": 2090.04,
+        "createdAt": "2026-03-09T10:23:14.853Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c2",
+        "date": "2025-09-19T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 288.1,
+        "waterLiters": 1833.3,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c3",
+        "date": "2025-09-20T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 137.35,
+        "waterLiters": 871.6,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c4",
+        "date": "2025-09-21T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 223.53,
+        "waterLiters": 1053.9,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c5",
+        "date": "2025-09-22T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 276.2,
+        "waterLiters": 1635.37,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c6",
+        "date": "2025-09-23T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 264.96,
+        "waterLiters": 1849.3,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c7",
+        "date": "2025-09-24T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 294.7,
+        "waterLiters": 1730.62,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c8",
+        "date": "2025-09-25T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 319.47,
+        "waterLiters": 1664.51,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1c9",
+        "date": "2025-09-26T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 260.22,
+        "waterLiters": 1623.99,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ca",
+        "date": "2025-09-27T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 190.81,
+        "waterLiters": 1458.1,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1cb",
+        "date": "2025-09-28T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 202.57,
+        "waterLiters": 1021.89,
+        "createdAt": "2026-03-09T10:23:14.854Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1cc",
+        "date": "2025-09-29T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 256.85,
+        "waterLiters": 1600.21,
+        "createdAt": "2026-03-09T10:23:14.855Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1cd",
+        "date": "2025-09-30T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 249.57,
+        "waterLiters": 1847.79,
+        "createdAt": "2026-03-09T10:23:14.855Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ce",
+        "date": "2025-10-01T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 265.94,
+        "waterLiters": 1794.44,
+        "createdAt": "2026-03-09T10:23:14.855Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1cf",
+        "date": "2025-10-02T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 243.77,
+        "waterLiters": 1921.11,
+        "createdAt": "2026-03-09T10:23:14.855Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d0",
+        "date": "2025-10-03T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 253.22,
+        "waterLiters": 1668.05,
+        "createdAt": "2026-03-09T10:23:14.855Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d1",
+        "date": "2025-10-04T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 172.06,
+        "waterLiters": 937.59,
+        "createdAt": "2026-03-09T10:23:14.855Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d2",
+        "date": "2025-10-05T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 194.56,
+        "waterLiters": 1217.61,
+        "createdAt": "2026-03-09T10:23:14.856Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d3",
+        "date": "2025-10-06T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 230.94,
+        "waterLiters": 1544.67,
+        "createdAt": "2026-03-09T10:23:14.856Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d4",
+        "date": "2025-10-07T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 275.23,
+        "waterLiters": 1749.22,
+        "createdAt": "2026-03-09T10:23:14.856Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d5",
+        "date": "2025-10-08T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 264.22,
+        "waterLiters": 1611.41,
+        "createdAt": "2026-03-09T10:23:14.856Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d6",
+        "date": "2025-10-09T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 271.75,
+        "waterLiters": 1894.19,
+        "createdAt": "2026-03-09T10:23:14.856Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d7",
+        "date": "2025-10-10T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 240.99,
+        "waterLiters": 2080.28,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d8",
+        "date": "2025-10-11T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 224,
+        "waterLiters": 1235.77,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1d9",
+        "date": "2025-10-12T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 217.48,
+        "waterLiters": 1218.24,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1da",
+        "date": "2025-10-13T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 226.79,
+        "waterLiters": 1527.53,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1db",
+        "date": "2025-10-14T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 235.99,
+        "waterLiters": 1533.13,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1dc",
+        "date": "2025-10-15T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 251.87,
+        "waterLiters": 1985.65,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1dd",
+        "date": "2025-10-16T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 274.52,
+        "waterLiters": 1880.93,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1de",
+        "date": "2025-10-17T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 320.4,
+        "waterLiters": 1873.94,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1df",
+        "date": "2025-10-18T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 172.34,
+        "waterLiters": 1020.03,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e0",
+        "date": "2025-10-19T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 180.91,
+        "waterLiters": 1303.71,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e1",
+        "date": "2025-10-20T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 304.94,
+        "waterLiters": 1672.82,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e2",
+        "date": "2025-10-21T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 224.62,
+        "waterLiters": 2058.7,
+        "createdAt": "2026-03-09T10:23:14.857Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e3",
+        "date": "2025-10-22T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 256.45,
+        "waterLiters": 1735.85,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e4",
+        "date": "2025-10-23T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 266.15,
+        "waterLiters": 1771.62,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e5",
+        "date": "2025-10-24T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 288.78,
+        "waterLiters": 1685.3,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e6",
+        "date": "2025-10-25T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 202.37,
+        "waterLiters": 1349.88,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e7",
+        "date": "2025-10-26T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 134.19,
+        "waterLiters": 1255.3,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e8",
+        "date": "2025-10-27T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 275.7,
+        "waterLiters": 1813.45,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1e9",
+        "date": "2025-10-28T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 267.93,
+        "waterLiters": 1987.02,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ea",
+        "date": "2025-10-29T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 261.48,
+        "waterLiters": 1950.85,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1eb",
+        "date": "2025-10-30T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 259.53,
+        "waterLiters": 1543.27,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ec",
+        "date": "2025-10-31T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 334.33,
+        "waterLiters": 1745.2,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ed",
+        "date": "2025-11-01T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 172.85,
+        "waterLiters": 1355.48,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ee",
+        "date": "2025-11-02T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 180.63,
+        "waterLiters": 1441.89,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ef",
+        "date": "2025-11-03T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 240.4,
+        "waterLiters": 1980.14,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f0",
+        "date": "2025-11-04T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 278.9,
+        "waterLiters": 1786.16,
+        "createdAt": "2026-03-09T10:23:14.858Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f1",
+        "date": "2025-11-05T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 322.59,
+        "waterLiters": 1962.75,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f2",
+        "date": "2025-11-06T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 300.89,
+        "waterLiters": 1570.18,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f3",
+        "date": "2025-11-07T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 307.12,
+        "waterLiters": 1930.04,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f4",
+        "date": "2025-11-08T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 159.5,
+        "waterLiters": 889.54,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f5",
+        "date": "2025-11-09T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 123.6,
+        "waterLiters": 1399.96,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f6",
+        "date": "2025-11-10T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 227.02,
+        "waterLiters": 1944.8,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f7",
+        "date": "2025-11-11T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 275.96,
+        "waterLiters": 1587.26,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f8",
+        "date": "2025-11-12T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 288.01,
+        "waterLiters": 1740.78,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1f9",
+        "date": "2025-11-13T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 265.68,
+        "waterLiters": 1861.34,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1fa",
+        "date": "2025-11-14T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 279.45,
+        "waterLiters": 1913.85,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1fb",
+        "date": "2025-11-15T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 168.36,
+        "waterLiters": 1231.62,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1fc",
+        "date": "2025-11-16T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 191.19,
+        "waterLiters": 1311.98,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1fd",
+        "date": "2025-11-17T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 339.55,
+        "waterLiters": 2008.06,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1fe",
+        "date": "2025-11-18T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 288.18,
+        "waterLiters": 1872.86,
+        "createdAt": "2026-03-09T10:23:14.859Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d1ff",
+        "date": "2025-11-19T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 253.98,
+        "waterLiters": 1836.89,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d200",
+        "date": "2025-11-20T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 339.22,
+        "waterLiters": 1853.13,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d201",
+        "date": "2025-11-21T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 250.65,
+        "waterLiters": 2034.67,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d202",
+        "date": "2025-11-22T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 163.05,
+        "waterLiters": 874.15,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d203",
+        "date": "2025-11-23T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 192.39,
+        "waterLiters": 1429.13,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d204",
+        "date": "2025-11-24T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 260.78,
+        "waterLiters": 1928.69,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d205",
+        "date": "2025-11-25T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 289.2,
+        "waterLiters": 1905.26,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d206",
+        "date": "2025-11-26T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 276.59,
+        "waterLiters": 2064.75,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d207",
+        "date": "2025-11-27T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 244.03,
+        "waterLiters": 1594.97,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d208",
+        "date": "2025-11-28T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 329.91,
+        "waterLiters": 1687.41,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d209",
+        "date": "2025-11-29T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 280.65,
+        "waterLiters": 1827.74,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d20a",
+        "date": "2025-11-30T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 223.35,
+        "waterLiters": 1386.76,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d20b",
+        "date": "2025-12-01T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 248.1,
+        "waterLiters": 1853.12,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d20c",
+        "date": "2025-12-02T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 290.83,
+        "waterLiters": 1909.69,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d20d",
+        "date": "2025-12-03T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 225.59,
+        "waterLiters": 1594.01,
+        "createdAt": "2026-03-09T10:23:14.860Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d20e",
+        "date": "2025-12-04T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 322.13,
+        "waterLiters": 2068.74,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d20f",
+        "date": "2025-12-05T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 304.89,
+        "waterLiters": 1810.4,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d210",
+        "date": "2025-12-06T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 176.92,
+        "waterLiters": 953.87,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d211",
+        "date": "2025-12-07T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 176.77,
+        "waterLiters": 1417.06,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d212",
+        "date": "2025-12-08T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 313.27,
+        "waterLiters": 1838.23,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d213",
+        "date": "2025-12-09T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 332.2,
+        "waterLiters": 1661.96,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d214",
+        "date": "2025-12-10T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 305.5,
+        "waterLiters": 1824.84,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d215",
+        "date": "2025-12-11T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 227.89,
+        "waterLiters": 1720.04,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d216",
+        "date": "2025-12-12T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 329.42,
+        "waterLiters": 1505.05,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d217",
+        "date": "2025-12-13T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 237.78,
+        "waterLiters": 1098.03,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d218",
+        "date": "2025-12-14T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 148.2,
+        "waterLiters": 1055.86,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d219",
+        "date": "2025-12-15T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 336.83,
+        "waterLiters": 1864.78,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d21a",
+        "date": "2025-12-16T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 268.1,
+        "waterLiters": 2052.4,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d21b",
+        "date": "2025-12-17T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 270.93,
+        "waterLiters": 1864.4,
+        "createdAt": "2026-03-09T10:23:14.861Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f92e3fbc73beee2d21c",
+        "date": "2025-12-18T10:23:14.844Z",
+        "building": "Admin Block",
+        "electricityKwh": 292.46,
+        "waterLiters": 1625.56,
+        "createdAt": "2026-03-09T10:23:14.862Z",
+        "__v": 0
+      }
+    ],
+    "alerts": [
+      {
+        "_id": "69ae9f93e3fbc73beee2d543",
+        "building": "Science Lab",
+        "type": "electricity",
+        "message": "Electricity usage in Science Lab increased 45.2% compared to average.",
+        "severity": "high",
+        "percentageIncrease": 45.2,
+        "resolved": false,
+        "timestamp": "2026-03-09T10:23:15.132Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f93e3fbc73beee2d544",
+        "building": "Admin Block",
+        "type": "water",
+        "message": "Water usage in Admin Block increased 38.7% compared to average.",
+        "severity": "medium",
+        "percentageIncrease": 38.7,
+        "resolved": false,
+        "timestamp": "2026-03-09T10:23:15.132Z",
+        "__v": 0
+      },
+      {
+        "_id": "69ae9f93e3fbc73beee2d545",
+        "building": "Dormitory A",
+        "type": "electricity",
+        "message": "Electricity usage in Dormitory A increased 62.1% compared to average.",
+        "severity": "critical",
+        "percentageIncrease": 62.1,
+        "resolved": true,
+        "timestamp": "2026-03-09T10:23:15.133Z",
+        "__v": 0,
+        "resolvedAt": "2026-03-09T11:40:23.007Z"
+      },
+      {
+        "_id": "69ae9f93e3fbc73beee2d546",
+        "building": "Library",
+        "type": "water",
+        "message": "Water usage in Library increased 22.3% compared to average.",
+        "severity": "low",
+        "percentageIncrease": 22.3,
+        "resolved": true,
+        "resolvedAt": "2026-03-09T10:23:15.131Z",
+        "timestamp": "2026-03-09T10:23:15.133Z",
+        "__v": 0
+      }
+    ],
+    "predictions": [],
+    "recommendations": []
+  }
+}

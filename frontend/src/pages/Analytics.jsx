@@ -5,7 +5,8 @@ import {
     Chart as ChartJS, CategoryScale, LinearScale, BarElement,
     ArcElement, PointElement, LineElement, Title, Tooltip, Legend, Filler
 } from 'chart.js';
-import { BarChart2, Leaf, Zap, Droplets } from 'lucide-react';
+import { BarChart2, Leaf, Zap, Droplets, Download } from 'lucide-react';
+import { exportToCSV } from '../services/exportUtils';
 
 ChartJS.register(CategoryScale, LinearScale, BarElement, ArcElement, PointElement, LineElement, Title, Tooltip, Legend, Filler);
 
@@ -92,14 +93,19 @@ export default function Analytics() {
                     <h1 style={{ fontSize: '26px', fontWeight: 800, marginBottom: '4px' }}>Analytics</h1>
                     <p style={{ color: '#64748b', fontSize: '14px' }}>Interactive charts & building comparison</p>
                 </div>
-                <div style={{ display: 'flex', gap: '6px' }}>
-                    {['daily', 'weekly', 'monthly'].map(p => (
-                        <button key={p} onClick={() => setPeriod(p)} style={{
-                            padding: '7px 14px', borderRadius: '8px', fontSize: '12px', fontWeight: 600, cursor: 'pointer',
-                            background: period === p ? 'rgba(16,185,129,0.15)' : 'rgba(255,255,255,0.04)',
-                            color: period === p ? '#10b981' : '#64748b', border: `1px solid ${period === p ? 'rgba(16,185,129,0.3)' : 'rgba(255,255,255,0.08)'}`,
-                        }}>{p.charAt(0).toUpperCase() + p.slice(1)}</button>
-                    ))}
+                <div style={{ display: 'flex', gap: '8px' }}>
+                    <button className="btn-secondary" onClick={() => exportToCSV(trends, 'consumption-trends.csv')}>
+                        <Download size={14} /> Export CSV
+                    </button>
+                    <div style={{ display: 'flex', gap: '6px' }}>
+                        {['daily', 'weekly', 'monthly'].map(p => (
+                            <button key={p} onClick={() => setPeriod(p)} style={{
+                                padding: '7px 14px', borderRadius: '8px', fontSize: '12px', fontWeight: 600, cursor: 'pointer',
+                                background: period === p ? 'rgba(16,185,129,0.15)' : 'rgba(255,255,255,0.04)',
+                                color: period === p ? '#10b981' : '#64748b', border: `1px solid ${period === p ? 'rgba(16,185,129,0.3)' : 'rgba(255,255,255,0.08)'}`,
+                            }}>{p.charAt(0).toUpperCase() + p.slice(1)}</button>
+                        ))}
+                    </div>
                 </div>
             </div>
 

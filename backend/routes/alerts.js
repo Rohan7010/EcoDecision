@@ -4,6 +4,8 @@ const axios = require('axios');
 const Alert = require('../models/Alert');
 const ResourceData = require('../models/ResourceData');
 const auth = require('../middleware/auth');
+const { sendEmail } = require('../services/emailService');
+const User = require('../models/User');
 
 // GET /api/alerts - list alerts
 router.get('/', auth, async (req, res) => {
@@ -64,6 +66,29 @@ router.post('/detect', auth, async (req, res) => {
                 }
             } catch (err) {
                 console.error(`ML Anomaly detection failed for ${building}:`, err.message);
+            }
+        }
+
+        // Send summary email if new alerts were detected
+        if (newAlerts.length > 0) {
+            try {
+                const admin = await User.findOne({ role: 'admin' });
+                const recipient = admin ? admin.email : process.env.SMTP_USER;
+                const subject = `🚨 ${newAlerts.length} New Sustainability Alerts Detected`;
+                const text = `The system has detected ${newAlerts.length} new anomalies in campus resource consumption.\n\n` + 
+                             newAlerts.map(a => `- [${a.severity.toUpperCase()}] ${a.building}: ${a.message}`).join('\n') +
+                             `\n\nLog in to the EcoDecision AI dashboard to review and resolve these issues.`;
+                
+                const html = `<h2>Sustainability Alerts</h2>
+                              <p>The system has detected <strong>${newAlerts.length} new anomalies</strong> in campus resource consumption.</p>
+                              <ul>
+                                ${newAlerts.map(a => `<li><strong>[${a.severity.toUpperCase()}]</strong> ${a.building}: ${a.message}</li>`).join('')}
+                              </ul>
+                              <p><a href="${process.env.FRONTEND_URL || 'http://localhost:5173'}/alerts">View Alerts Dashboard</a></p>`;
+
+                await sendEmail(recipient, subject, text, html);
+            } catch (emailErr) {
+                console.error('Failed to send alerts notification email:', emailErr.message);
             }
         }
 

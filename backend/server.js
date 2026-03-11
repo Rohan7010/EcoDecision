@@ -23,6 +23,7 @@ app.use('/api/recommendations', require('./routes/recommendations'));
 app.use('/api/predictions', require('./routes/predictions'));
 app.use('/api/chatbot', require('./routes/chatbot'));
 app.use('/api/buildings', require('./routes/buildings'));
+app.use('/api/email', require('./routes/email').emailRoutes);
 
 app.get('/', (req, res) => res.json({ message: 'EcoDecision AI API Running 🌿' }));
 

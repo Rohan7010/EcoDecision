@@ -20,10 +20,24 @@ export default function Reports() {
 
     useEffect(() => {
         const load = async () => {
+            setLoading(true);
             try {
-                const [s, b, r] = await Promise.all([getSummary(), getBuildings(), getRecommendations()]);
-                setSummary(s.data); setBuildings(b.data); setRecs(r.data);
-            } catch { } setLoading(false);
+                // Fetch independently so one failure doesn't block all
+                const fetchSummary = getSummary().catch(err => ({ data: null }));
+                const fetchBuildings = getBuildings().catch(err => ({ data: [] }));
+                const fetchRecs = getRecommendations().catch(err => ({ data: [] }));
+
+                const [s, b, r] = await Promise.all([fetchSummary, fetchBuildings, fetchRecs]);
+
+                if (s.data) setSummary(s.data);
+                if (b.data) setBuildings(b.data);
+                if (r.data) setRecs(r.data);
+            } catch (err) {
+                console.error('Failed to load report data:', err);
+                toast.error('Partial data load failure');
+            } finally {
+                setLoading(false);
+            }
         };
         load();
     }, []);

@@ -16,6 +16,15 @@
   --color-muted: #111111;
 }
 
+.dark-theme {
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-surface-2: #334155;
+  --color-border: #334155;
+  --color-text: #f1f5f9;
+  --color-muted: #94a3b8;
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -36,7 +45,13 @@ body {
   border-radius: 16px;
   backdrop-filter: blur(16px);
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+  color: var(--color-text);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dark-theme .glass-card {
+  background: rgba(30, 41, 59, 0.7);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
 }
 
 .glass-card:hover {
@@ -299,6 +314,31 @@ body {
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
 }
 
+.dark-theme .chat-bubble-bot {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.dark-theme .eco-table th {
+  color: var(--color-muted);
+}
+
+.dark-theme .eco-table td {
+  color: var(--color-text);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dark-theme .sidebar {
+  background: #0f172a;
+  border-right: 1px solid #1e293b;
+}
+
+.dark-theme .sidebar-logo div, 
+.dark-theme .sidebar-nav div,
+.dark-theme .nav-item span {
+  color: #f1f5f9 !important;
+}
+
 /* Score circle */
 .score-ring {
   width: 80px;
@@ -369,4 +409,210 @@ body {
 
 .fade-in {
   animation: fadeIn 0.4s ease;
+}
+
+/* Animations */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-left {
+  opacity: 0;
+  animation: slideInLeft 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-right {
+  opacity: 0;
+  animation: slideInRight 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
+}
+
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+.delay-500 {
+  animation-delay: 500ms;
+}
+
+/* Sparkle Effect */
+@keyframes twinkle {
+
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+
+  50% {
+    opacity: 0.8;
+    transform: scale(1.5);
+  }
+}
+
+.bg-sparkle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  /* Above the dark overlay, below the content */
+}
+
+/* Dashboard Resource Effects */
+@keyframes electric-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 5px rgba(245, 158, 11, 0.2), inset 0 0 5px rgba(245, 158, 11, 0.1);
+  }
+
+  50% {
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.4), inset 0 0 10px rgba(245, 158, 11, 0.2);
+  }
+}
+
+@keyframes water-wave {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes zap-bolt {
+
+  0%,
+  100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+
+  10%,
+  30%,
+  50% {
+    transform: scale(1.1) rotate(5deg);
+    filter: brightness(1.5) drop-shadow(0 0 5px #f59e0b);
+  }
+
+  20%,
+  40% {
+    transform: scale(0.9) rotate(-5deg);
+    filter: brightness(1.2);
+  }
+}
+
+@keyframes water-drop {
+
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(4px) scale(0.9);
+  }
+}
+
+.electric-card-effect {
+  animation: electric-glow 2s infinite ease-in-out;
+  border: 1px solid rgba(245, 158, 11, 0.3) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.electric-card-effect::after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,
+      transparent 45%,
+      rgba(245, 158, 11, 0.1) 50%,
+      transparent 55%);
+  animation: water-wave 3s infinite linear;
+  pointer-events: none;
+}
+
+.water-card-effect {
+  background: linear-gradient(135deg, #ffffff 0%, rgba(14, 165, 233, 0.05) 100%) !important;
+  border: 1px solid rgba(14, 165, 233, 0.3) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.water-card-effect::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: rgba(14, 165, 233, 0.3);
+  animation: water-wave 4s infinite linear;
+  background: linear-gradient(90deg, rgba(14, 165, 233, 0) 0%, rgba(14, 165, 233, 0.5) 50%, rgba(14, 165, 233, 0) 100%);
+  background-size: 200% 100%;
+}
+
+.zap-animate {
+  animation: zap-bolt 1.5s infinite ease-in-out;
+}
+
+.water-animate {
+  animation: water-drop 2s infinite ease-in-out;
 }

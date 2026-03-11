@@ -27,7 +27,11 @@ router.get('/:id', auth, async (req, res) => {
 // POST create new building
 router.post('/', auth, async (req, res) => {
     try {
-        const { name, buildingId, type, constructionYear, totalArea, location, manager, contactEmail, contactPhone, description, features } = req.body;
+        const {
+            name, buildingId, type, constructionYear, totalArea,
+            floors, occupancy, targetElectricityReduction, targetWaterReduction,
+            location, manager, contactEmail, contactPhone, description, features
+        } = req.body;
 
         // Validate required fields
         if (!name || !buildingId || !type || !constructionYear || !totalArea) {
@@ -46,6 +50,10 @@ router.post('/', auth, async (req, res) => {
             type,
             constructionYear,
             totalArea,
+            floors: floors || 1,
+            occupancy: occupancy || 0,
+            targetElectricityReduction: targetElectricityReduction || 0,
+            targetWaterReduction: targetWaterReduction || 0,
             location,
             manager,
             contactEmail,

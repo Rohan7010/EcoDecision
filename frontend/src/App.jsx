@@ -12,6 +12,9 @@ import Alerts from './pages/Alerts';
 import Reports from './pages/Reports';
 import ChatAssistant from './pages/ChatAssistant';
 import BuildingManagement from './pages/BuildingManagement';
+import AddBuilding from './pages/AddBuilding';
+import Leaderboard from './pages/Leaderboard';
+import Profile from './pages/Profile';
 
 const ProtectedRoute = ({ children }) => {
   const { user, loading } = useAuth();
@@ -38,11 +41,14 @@ function AppRoutes() {
       <Route path="/dashboard" element={<ProtectedRoute><Layout><Dashboard /></Layout></ProtectedRoute>} />
       <Route path="/data-entry" element={<ProtectedRoute><Layout><DataEntry /></Layout></ProtectedRoute>} />
       <Route path="/buildings" element={<ProtectedRoute><Layout><BuildingManagement /></Layout></ProtectedRoute>} />
+      <Route path="/buildings/add" element={<ProtectedRoute><Layout><AddBuilding /></Layout></ProtectedRoute>} />
       <Route path="/analytics" element={<ProtectedRoute><Layout><Analytics /></Layout></ProtectedRoute>} />
       <Route path="/predictions" element={<ProtectedRoute><Layout><Predictions /></Layout></ProtectedRoute>} />
       <Route path="/alerts" element={<ProtectedRoute><Layout><Alerts /></Layout></ProtectedRoute>} />
       <Route path="/reports" element={<ProtectedRoute><Layout><Reports /></Layout></ProtectedRoute>} />
       <Route path="/chat" element={<ProtectedRoute><Layout><ChatAssistant /></Layout></ProtectedRoute>} />
+      <Route path="/leaderboard" element={<ProtectedRoute><Layout><Leaderboard /></Layout></ProtectedRoute>} />
+      <Route path="/profile" element={<ProtectedRoute><Layout><Profile /></Layout></ProtectedRoute>} />
       <Route path="*" element={<Navigate to="/dashboard" />} />
     </Routes>
   );

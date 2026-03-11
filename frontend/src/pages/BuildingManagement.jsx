@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from 'react';
-import { Search, Filter, Bell, Plus, Building2, Beaker, Home, BookOpen, Edit2, Trash2, ShieldAlert, Cpu, X } from 'lucide-react';
-import { getAllBuildings, createBuilding, deleteBuilding } from '../services/api';
+import { useNavigate } from 'react-router-dom';
+import { Search, Filter, Bell, Plus, Building2, Beaker, Home, BookOpen, Edit2, Trash2, ShieldAlert } from 'lucide-react';
+import { getAllBuildings, deleteBuilding } from '../services/api';
 import toast from 'react-hot-toast';
 
-const BUILDING_TYPES = ['ACADEMIC', 'LAB', 'RESIDENTIAL', 'ADMINISTRATIVE', 'UTILITY'];
 const TYPE_ICONS = {
     ACADEMIC: BookOpen,
     LAB: Beaker,
@@ -13,23 +13,10 @@ const TYPE_ICONS = {
 };
 
 export default function BuildingManagement() {
+    const navigate = useNavigate();
     const [search, setSearch] = useState('');
     const [buildings, setBuildings] = useState([]);
     const [loading, setLoading] = useState(true);
-    const [showModal, setShowModal] = useState(false);
-    const [formData, setFormData] = useState({
-        name: '',
-        buildingId: '',
-        type: 'ACADEMIC',
-        constructionYear: new Date().getFullYear(),
-        totalArea: '',
-        location: '',
-        manager: '',
-        contactEmail: '',
-        contactPhone: '',
-        description: ''
-    });
-    const [submitting, setSubmitting] = useState(false);
 
     useEffect(() => {
         loadBuildings();
@@ -44,41 +31,6 @@ export default function BuildingManagement() {
             toast.error('Failed to load buildings');
         } finally {
             setLoading(false);
-        }
-    };
-
-    const handleAddBuilding = async () => {
-        try {
-            if (!formData.name || !formData.buildingId || !formData.totalArea) {
-                toast.error('Please fill in all required fields');
-                return;
-            }
-
-            setSubmitting(true);
-            await createBuilding({
-                ...formData,
-                totalArea: parseInt(formData.totalArea),
-                constructionYear: parseInt(formData.constructionYear)
-            });
-            toast.success('Building created successfully!');
-            setShowModal(false);
-            setFormData({
-                name: '',
-                buildingId: '',
-                type: 'ACADEMIC',
-                constructionYear: new Date().getFullYear(),
-                totalArea: '',
-                location: '',
-                manager: '',
-                contactEmail: '',
-                contactPhone: '',
-                description: ''
-            });
-            loadBuildings();
-        } catch (err) {
-            toast.error(err.response?.data?.message || 'Failed to create building');
-        } finally {
-            setSubmitting(false);
         }
     };
 
@@ -138,7 +90,7 @@ export default function BuildingManagement() {
                         <span style={{ position: 'absolute', top: 0, right: 0, width: '6px', height: '6px', background: '#ef4444', borderRadius: '50%' }} />
                     </button>
                     <button
-                        onClick={() => setShowModal(true)}
+                        onClick={() => navigate('/buildings/add')}
                         className="btn-primary"
                         style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 16px', borderRadius: '8px', background: '#115e59', cursor: 'pointer', border: 'none', color: 'white', fontWeight: 600 }}
                     >
@@ -161,7 +113,6 @@ export default function BuildingManagement() {
                     </div>
                     <div style={{ display: 'flex', gap: '12px' }}>
                         <button style={{ padding: '8px 16px', borderRadius: '8px', border: '1px solid #e2e8f0', background: '#f8fafc', color: '#64748b', fontSize: '13px', fontWeight: 500, cursor: 'pointer' }}>Building Type</button>
-                        <button style={{ padding: '8px 16px', borderRadius: '8px', border: '1px solid #e2e8f0', background: '#f8fafc', color: '#64748b', fontSize: '13px', fontWeight: 500, cursor: 'pointer' }}>Sensor Status</button>
                         <button style={{ padding: '8px 12px', borderRadius: '8px', border: '1px solid #e2e8f0', background: '#e2e8f0', color: '#000000', cursor: 'pointer' }}>
                             <Filter size={16} />
                         </button>
@@ -177,7 +128,6 @@ export default function BuildingManagement() {
                             <th style={{ padding: '16px 8px', color: '#94a3b8', fontSize: '11px', fontWeight: 700, textTransform: 'uppercase' }}>Construction</th>
                             <th style={{ padding: '16px 8px', color: '#94a3b8', fontSize: '11px', fontWeight: 700, textTransform: 'uppercase' }}>Sustainability Score</th>
                             <th style={{ padding: '16px 8px', color: '#94a3b8', fontSize: '11px', fontWeight: 700, textTransform: 'uppercase' }}>Total Area</th>
-                            <th style={{ padding: '16px 8px', color: '#94a3b8', fontSize: '11px', fontWeight: 700, textTransform: 'uppercase' }}>Sensor Status</th>
                             <th style={{ padding: '16px 8px', color: '#94a3b8', fontSize: '11px', fontWeight: 700, textTransform: 'uppercase' }}>Actions</th>
                         </tr>
                     </thead>
@@ -185,7 +135,6 @@ export default function BuildingManagement() {
                         {filteredBuildings.map((b) => {
                             const scoreColors = getScoreColor(b.sustainabilityScore || 50);
                             const typeStyle = getTypeStyle(b.type);
-                            const statusColor = getStatusIconColor(b.sensorStatus);
                             const Icon = TYPE_ICONS[b.type] || Building2;
 
                             return (
@@ -215,12 +164,6 @@ export default function BuildingManagement() {
                                         <div style={{ color: '#0f172a', fontWeight: 500 }}>{(b.totalArea || 0).toLocaleString()}</div>
                                         <div style={{ fontSize: '11px' }}>sq ft</div>
                                     </td>
-                                    <td style={{ padding: '16px 8px', color: '#475569', fontSize: '13px' }}>
-                                        <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                                            <div style={{ width: '6px', height: '6px', borderRadius: '50%', background: statusColor }} />
-                                            {b.sensorStatus}
-                                        </div>
-                                    </td>
                                     <td style={{ padding: '16px 8px' }}>
                                         <div style={{ display: 'flex', gap: '12px' }}>
                                             <button style={{ background: 'transparent', border: 'none', cursor: 'pointer', color: '#94a3b8' }}><Edit2 size={16} /></button>
@@ -244,7 +187,7 @@ export default function BuildingManagement() {
             </div>
 
             {/* Bottom Cards */}
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '24px' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '24px' }}>
                 <div className="glass-card" style={{ padding: '24px', display: 'flex', flexDirection: 'column' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '16px' }}>
                         <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: 'rgba(16,185,129,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -262,23 +205,6 @@ export default function BuildingManagement() {
                     </div>
                 </div>
 
-                <div className="glass-card" style={{ padding: '24px', display: 'flex', flexDirection: 'column' }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '16px' }}>
-                        <div style={{ width: '36px', height: '36px', borderRadius: '10px', background: 'rgba(245,158,11,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                            <Cpu size={20} color="#f59e0b" />
-                        </div>
-                        <span style={{ fontSize: '11px', fontWeight: 700, color: '#94a3b8', textTransform: 'uppercase' }}>System Health</span>
-                    </div>
-                    <h3 style={{ fontSize: '18px', fontWeight: 800, margin: '0 0 8px 0' }}>Sensor Alerts</h3>
-                    <p style={{ color: '#64748b', fontSize: '14px', margin: '0 0 20px 0', lineHeight: 1.5 }}>
-                        {buildings.filter(b => b.sensorStatus !== 'Active').length > 0
-                            ? `${buildings.filter(b => b.sensorStatus !== 'Active').length} buildings require maintenance review.`
-                            : 'All building sensors operating normally.'}
-                    </p>
-                    <div style={{ marginTop: 'auto' }}>
-                        <button style={{ background: 'transparent', border: 'none', color: '#0f172a', fontWeight: 700, fontSize: '13px', padding: 0, textTransform: 'uppercase', letterSpacing: '0.05em', cursor: 'pointer' }}>Run Diagnostic</button>
-                    </div>
-                </div>
 
                 <div className="glass-card" style={{ padding: '24px', background: '#115e59', color: 'white' }}>
                     <h3 style={{ fontSize: '18px', fontWeight: 800, margin: '0 0 12px 0' }}>Sustainable Campus Goal</h3>

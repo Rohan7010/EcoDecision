@@ -10,11 +10,12 @@ const navItems = [
     { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
     { to: '/analytics', icon: BarChart2, label: 'Analytics' },
     { to: '/buildings', icon: Building2, label: 'Buildings' },
-    { to: '/predictions', icon: TrendingUp, label: 'Predictions' },
+    { to: '/leaderboard', icon: TrendingUp, label: 'Leaderboard' },
     { to: '/alerts', icon: AlertTriangle, label: 'Alerts' },
     { to: '/reports', icon: FileText, label: 'Reports' },
     { to: '/data-entry', icon: Database, label: 'Data Entry' },
     { to: '/chat', icon: MessageSquare, label: 'AI Assistant' },
+    { to: '/profile', icon: Leaf, label: 'Settings' },
 ];
 
 export default function Sidebar() {

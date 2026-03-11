@@ -12,7 +12,7 @@ const SUGGESTIONS = [
 
 const formatMessage = (text) => {
     return text
-        .replace(/\*\*(.*?)\*\*/g, '<strong style="color:#e2e8f0">$1</strong>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong style="color:#ef4444">$1</strong>')
         .replace(/\*(.*?)\*/g, '<em>$1</em>')
         .replace(/\n/g, '<br/>');
 };

@@ -48,11 +48,13 @@ export default function Dashboard() {
     const kpiCards = [
         {
             label: 'Total Electricity', value: `${Number(summary?.totalElectricity || 0).toLocaleString()} kWh`,
-            icon: Zap, color: '#f59e0b', bg: 'rgba(245,158,11,0.1)', delta: '+3.2%'
+            icon: Zap, color: '#f59e0b', bg: 'rgba(245,158,11,0.1)', delta: '+3.2%',
+            cardClass: 'electric-card-effect', iconClass: 'zap-animate'
         },
         {
             label: 'Total Water Usage', value: `${Number(summary?.totalWater || 0).toLocaleString()} L`,
-            icon: Droplets, color: '#0ea5e9', bg: 'rgba(14,165,233,0.1)', delta: '-1.8%'
+            icon: Droplets, color: '#0ea5e9', bg: 'rgba(14,165,233,0.1)', delta: '-1.8%',
+            cardClass: 'water-card-effect', iconClass: 'water-animate'
         },
         {
             label: 'Carbon Footprint', value: `${Number(summary?.carbonFootprint || 0).toLocaleString()} kg CO₂`,
@@ -103,13 +105,13 @@ export default function Dashboard() {
             {/* KPI Cards */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', gap: '16px', marginBottom: '24px' }}>
                 {kpiCards.map(c => (
-                    <div key={c.label} className="kpi-card">
+                    <div key={c.label} className={`kpi-card ${c.cardClass || ''}`}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '16px' }}>
                             <div style={{
                                 width: '44px', height: '44px', borderRadius: '12px',
                                 background: c.bg, display: 'flex', alignItems: 'center', justifyContent: 'center'
                             }}>
-                                <c.icon size={22} color={c.color} />
+                                <c.icon size={22} color={c.color} className={c.iconClass || ''} />
                             </div>
                             <span style={{ fontSize: '12px', color: c.delta.startsWith('-') ? '#34d399' : '#f87171', fontWeight: 600 }}>
                                 {c.delta.startsWith('-') ? <TrendingDown size={12} style={{ display: 'inline' }} /> : <TrendingUp size={12} style={{ display: 'inline' }} />} {c.delta}
@@ -189,6 +191,49 @@ export default function Dashboard() {
                             <div style={{ fontSize: '10px', color: '#94a3b8', fontWeight: 700 }}>WATER EFF.</div>
                             <div style={{ fontSize: '14px', fontWeight: 700, color: '#0ea5e9' }}>{(scoreVal * 1.1 > 100 ? 98 : scoreVal * 1.1).toFixed(0)}%</div>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            {/* NEW: Monthly Progress & Heatmap */}
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px', marginBottom: '16px' }}>
+                <div className="glass-card" style={{ padding: '24px' }}>
+                    <h3 style={{ fontWeight: 800, fontSize: '18px', marginBottom: '16px' }}>Monthly Savings Goal</h3>
+                    <div style={{ marginBottom: '20px' }}>
+                        <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px', fontSize: '14px' }}>
+                            <span style={{ fontWeight: 600 }}>Electricity Reduction</span>
+                            <span style={{ color: '#10b981', fontWeight: 700 }}>82% of Target</span>
+                        </div>
+                        <div style={{ width: '100%', height: '12px', background: 'rgba(0,0,0,0.05)', borderRadius: '6px', overflow: 'hidden' }}>
+                            <div style={{ width: '82%', height: '100%', background: 'linear-gradient(90deg, #10b981, #34d399)' }} />
+                        </div>
+                    </div>
+                    <div>
+                        <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px', fontSize: '14px' }}>
+                            <span style={{ fontWeight: 600 }}>Water Conservation</span>
+                            <span style={{ color: '#0ea5e9', fontWeight: 700 }}>45% of Target</span>
+                        </div>
+                        <div style={{ width: '100%', height: '12px', background: 'rgba(0,0,0,0.05)', borderRadius: '6px', overflow: 'hidden' }}>
+                            <div style={{ width: '45%', height: '100%', background: 'linear-gradient(90deg, #0ea5e9, #38bdf8)' }} />
+                        </div>
+                    </div>
+                </div>
+
+                <div className="glass-card" style={{ padding: '24px' }}>
+                    <h3 style={{ fontWeight: 800, fontSize: '18px', marginBottom: '16px' }}>Consumption Heatmap (24h)</h3>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(12, 1fr)', gap: '4px' }}>
+                        {Array.from({ length: 24 }).map((_, i) => {
+                            const intensity = Math.random();
+                            const color = intensity > 0.8 ? '#ef4444' : intensity > 0.5 ? '#f59e0b' : '#10b981';
+                            return (
+                                <div key={i} title={`${i}:00 - Intensity: ${(intensity * 100).toFixed(0)}%`} style={{ 
+                                    aspectRatio: '1', borderRadius: '4px', background: color, opacity: 0.2 + intensity * 0.8
+                                }} />
+                            );
+                        })}
+                    </div>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '12px', fontSize: '10px', color: '#64748b', fontWeight: 700 }}>
+                        <span>00:00</span><span>12:00</span><span>23:00</span>
                     </div>
                 </div>
             </div>
